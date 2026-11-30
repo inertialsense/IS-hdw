@@ -15,13 +15,13 @@ LifeCycleDefinitionGUID=
 RevisionNamingSchemeGUID=
 
 [OutputGroup1]
-Name=IG-3.OutJob
+Name=
 Description=
-TargetOutputMedium=Schematic
+TargetOutputMedium=3D Model
 VariantName=IS-IG-r3.0.0-G
 VariantScope=1
 CurrentConfigurationName=
-TargetPrinter=Virtual Printer
+TargetPrinter=IS-HP8710 (HP OfficeJet Pro 8710)
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=0
 OutputMedium1=Print To Dell Laser Printer 1710
 OutputMedium1_Type=Printer
@@ -112,7 +112,7 @@ OutputName3=Schematic Prints
 OutputCategory3=Documentation
 OutputDocumentPath3=[Project Physical Documents]
 OutputVariantName3=ISR-DSP-VESU-02-01
-OutputEnabled3=1
+OutputEnabled3=0
 OutputEnabled3_OutputMedium1=0
 OutputEnabled3_OutputMedium2=3
 OutputEnabled3_OutputMedium3=0
@@ -670,7 +670,7 @@ OutputName27=PCB 3D Video
 OutputCategory27=Documentation
 OutputDocumentPath27=
 OutputVariantName27=
-OutputEnabled27=0
+OutputEnabled27=1
 OutputEnabled27_OutputMedium1=0
 OutputEnabled27_OutputMedium2=0
 OutputEnabled27_OutputMedium3=0
@@ -717,11 +717,11 @@ OutputDefault29=0
 PageOptions29=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
 
 [PublishSettings]
-OutputFilePath2=C:\_IS\IS-hdw\altium\Projects\INS_AHRS\EVB_r1-5\Manufacturing\VariantName_PCB\
+OutputFilePath2=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName261130_PCB\
 ReleaseManaged2=0
 OutputBasePath2=Manufacturing\
-OutputPathMedia2==VariantName +"_PCB"
-OutputPathMediaValue2==VariantName +"_PCB"
+OutputPathMedia2==VariantName + '-' + OutputDate +"_PCB"
+OutputPathMediaValue2==VariantName + '-' + OutputDate +"_PCB"
 OutputPathOutputer2=
 OutputPathOutputerPrefix2=
 OutputPathOutputerValue2=PDFs
@@ -744,11 +744,11 @@ ShowComponentParameters2=1
 GlobalBookmarks2=0
 PDFACompliance2=Disabled
 PDFVersion2=Default
-OutputFilePath3=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_PCB\
+OutputFilePath3=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_PCB\
 ReleaseManaged3=0
 OutputBasePath3=Manufacturing\
-OutputPathMedia3==VariantName +"_PCB"
-OutputPathMediaValue3==VariantName +"_PCB"
+OutputPathMedia3==VariantName + '-' + OutputDate + "_PCB"
+OutputPathMediaValue3==VariantName + '-' + OutputDate + "_PCB"
 OutputPathOutputer3=[Output Type]
 OutputPathOutputerPrefix3=
 OutputPathOutputerValue3=
@@ -781,11 +781,11 @@ MarkNetLabels4=1
 MarkPortsId4=1
 WebOutputMediumType4=FS
 OutputDirectory4=C:\Program Files\Altium Designer Summer 09\Procerus Projects\GPS\Ublox\Ublox_v1.1r0\Project Outputs for Ublox_v1.1\WebOutput
-OutputFilePath5=C:\_IS\IS-hdw\altium\Projects\INS_AHRS\EVB_r1-5\Manufacturing\VariantName_Assembly\
+OutputFilePath5=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
 ReleaseManaged5=0
 OutputBasePath5=Manufacturing\
-OutputPathMedia5==VariantName +"_Assembly"
-OutputPathMediaValue5==VariantName +"_Assembly"
+OutputPathMedia5==VariantName + '-' + OutputDate + "_Assembly"
+OutputPathMediaValue5==VariantName + '-' + OutputDate + "_Assembly"
 OutputPathOutputer5=
 OutputPathOutputerPrefix5=PDF
 OutputPathOutputerValue5=PDF
@@ -808,11 +808,11 @@ ShowComponentParameters5=1
 GlobalBookmarks5=0
 PDFACompliance5=Disabled
 PDFVersion5=Default
-OutputFilePath6=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
+OutputFilePath6=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
 ReleaseManaged6=0
 OutputBasePath6=Manufacturing\
-OutputPathMedia6==VariantName +"_Assembly"
-OutputPathMediaValue6==VariantName +"_Assembly"
+OutputPathMedia6==VariantName + '-' + OutputDate + "_Assembly"
+OutputPathMediaValue6==VariantName + '-' + OutputDate + "_Assembly"
 OutputPathOutputer6=[Output Type]
 OutputPathOutputerPrefix6=
 OutputPathOutputerValue6=
@@ -858,7 +858,7 @@ FFmpegPixelFormat7=0
 FFmpegQuality7=80
 WmvVideoCodecName7=Windows Media Video V7
 WmvQuality7=100
-OutputFilePath8=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\IS-IG-r3.0-G_schem.pdf
+OutputFilePath8=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_schematic.pdf
 ReleaseManaged8=0
 OutputBasePath8=Manufacturing\
 OutputPathMedia8=
@@ -869,7 +869,7 @@ OutputPathOutputerValue8=
 OutputFileName8=IG-3.PDF
 OutputFileNameMulti8=
 UseOutputNameForMulti8=0
-OutputFileNameSpecial8== VariantName + '_schematic.pdf'
+OutputFileNameSpecial8==VariantName + '-' + OutputDate + '_schematic.pdf'
 OpenOutput8=0
 PromptOverwrite8=0
 PublishMethod8=0
@@ -887,9 +887,9 @@ PDFACompliance8=Disabled
 PDFVersion8=Default
 
 [GeneratedFilesSettings]
-RelativeOutputPath2=C:\_IS\IS-hdw\altium\Projects\INS_AHRS\EVB_r1-5\Manufacturing\VariantName_PCB\
+RelativeOutputPath2=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName261130_PCB\
 OpenOutputs2=0
-RelativeOutputPath3=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_PCB\
+RelativeOutputPath3=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_PCB\
 OpenOutputs3=0
 AddToProject3=0
 TimestampFolder3=0
@@ -901,9 +901,9 @@ OpenIPCOutput3=0
 EnableReload3=0
 RelativeOutputPath4=C:\_Walt\Altium\Projects\Mentor\Mentor_r1-0\Project Outputs\
 OpenOutputs4=1
-RelativeOutputPath5=C:\_IS\IS-hdw\altium\Projects\INS_AHRS\EVB_r1-5\Manufacturing\VariantName_Assembly\
+RelativeOutputPath5=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
 OpenOutputs5=0
-RelativeOutputPath6=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
+RelativeOutputPath6=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_Assembly\
 OpenOutputs6=0
 AddToProject6=0
 TimestampFolder6=0
@@ -915,6 +915,6 @@ OpenIPCOutput6=0
 EnableReload6=0
 RelativeOutputPath7=C:\_IS\hdw\IS-hdw\altium\Projects\INS_AHRS\EVB_r1-2\Manufacturing\uINS.wmv
 OpenOutputs7=1
-RelativeOutputPath8=C:\Users\WaltJohnson\hdw\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\IS-IG-r3.0-G_schem.pdf
+RelativeOutputPath8=C:\Users\tmcd2\HardwareRepo\IS-hdw\Products\IG-3\IG-3-0-G\Altium\Manufacturing\VariantName_schematic.pdf
 OpenOutputs8=0
 
