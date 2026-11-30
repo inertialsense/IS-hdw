@@ -1,6 +1,6 @@
 # IG-3.0
 
-![IG-2.1](Images/IG-2.png)
+![IG-3-G](Images\ig-3.0.png)
 
 The InertialSense IG-3.0 module combines the IMX-6 and GPX-1 dual multi-band GNSS receiver in a compact surface mount modular form factor. 
 
