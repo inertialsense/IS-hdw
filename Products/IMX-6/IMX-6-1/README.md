@@ -13,9 +13,9 @@ The **IMX-6**™ is a 10-DOF sensor module consisting of a tactical grade Inerti
   - **Dynamic: 0.03° Roll/Pitch, 0.09° Heading**
   - **Static: 0.1° Roll/Pitch, 0.5° Heading**
 - **Surface Mount Reflowable (PCB Module)**
-- Up to 8 KHz IMU and 500 Hz INS Output Data Rate
+- Up to 8 kHz IMU and 500 Hz INS Output Data Rate
 - Small Form Factor:  15.6 x 12.5 x 2.9 mm
-- Light Weight:  0.9 g
+- Lightweight:  0.9 g
 - Low power consumption:  <110 mW
 - External GNSS Support (Multi-Band)
 - Attitude (Roll, Pitch, Yaw, Quaternions), Velocity, and Position UTC Time Synchronized
@@ -34,7 +34,7 @@ The **IMX-6**™ is a 10-DOF sensor module consisting of a tactical grade Inerti
 - Automotive Navigation
 - Stabilized Platforms
 - Antenna and Camera Pointing
-- First Responder and Trackers
+- First Responders and Trackers
 - Health, Fitness, and Sport Monitors
 - Robotics and Ground Vehicles
 - Maritime
@@ -43,7 +43,7 @@ The **IMX-6**™ is a 10-DOF sensor module consisting of a tactical grade Inerti
 
 <img src="https://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo.svg" width="100" align="right" />
 
-Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included *LICENSE* file for details.
+Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included [LICENSE](../../../LICENSE) file for details.
 
 ------
 

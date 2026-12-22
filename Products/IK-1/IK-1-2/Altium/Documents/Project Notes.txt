@@ -11,7 +11,7 @@ Changes for r1.2.1 (Current)
 ________________________________________________________________________________
 
 Changes for r1.2.0
-+ Fixed VSUB (+5V) through hole connection point that was incorrectly connected
++ Fixed VUSB (+5V) through hole connection point that was incorrectly connected
   to ground.
 + Clean up design rules.
 
@@ -23,7 +23,7 @@ Changes for r1.1.1
 
 ________________________________________________________________________________
 
-Changes for r1.1.0 (Current)
+Changes for r1.1.0
 + Add VUSB (+5V) to a through hole that can be used to wire USB pigtail to. USB
   data and ground are already available.
 + Ensure VAUX (VUSB) jumper is always loaded.  Users must remove that for 1.8V
@@ -31,6 +31,6 @@ Changes for r1.1.0 (Current)
 
 ________________________________________________________________________________
 
-Changes for r1.0.0 (Current)
+Changes for r1.0.0
 - 
 

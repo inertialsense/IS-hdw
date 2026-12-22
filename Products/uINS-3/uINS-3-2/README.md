@@ -6,10 +6,10 @@ The Inertial Sense uINS is a miniature calibrated dual GPS aided Inertial Naviga
 
 ## Features
 
-- Accuracy INS (w/ IMU-5):  0.1° Roll/Pitch, 0.3° Dynamic Heading
-- Up to 1KHz IMU and INS Output Data Rate
+- INS Accuracy:  0.1° Roll/Pitch, 0.3° Dynamic Heading
+- Up to 1 kHz IMU and INS Output Data Rate
 - Small Form Factor:  16.3 x 12.6 x 4.6 mm
-- Light Weight:  1.3 g
+- Lightweight:  1.3 g
 - Low power consumption:  <420mW
 - External GNSS Support (Multi-Band)
 - Attitude (Roll, Pitch, Yaw, Quaternions), Velocity, and Position UTC Time Synchronized
@@ -29,7 +29,7 @@ The Inertial Sense uINS is a miniature calibrated dual GPS aided Inertial Naviga
 - Automotive Navigation
 - Stabilized Platforms
 - Antenna and Camera Pointing
-- First Responder and Trackers
+- First Responders and Trackers
 - Health, Fitness, and Sport Monitors
 - Robotics and Ground Vehicles
 - Maritime
@@ -38,7 +38,7 @@ The Inertial Sense uINS is a miniature calibrated dual GPS aided Inertial Naviga
 
 <img src="https://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo.svg" width="100" align="right" />
 
-Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included *LICENSE* file for details.
+Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included [LICENSE](../../../LICENSE) file for details.
 
 ------
 

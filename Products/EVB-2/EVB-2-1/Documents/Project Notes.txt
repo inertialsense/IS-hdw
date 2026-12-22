@@ -20,20 +20,20 @@ ________________________________________________________________________________
 
 Changes for r2.1.1
 + Move TIOA1 (TC input) pin from GPIO1 to GPIO9 for measuring encoder velocity
-  on to GPIO9 (multi-tie).  We would not like to have to tie GPIO9 and GPIO3
+  on to GPIO9 (multi-tie).  We would like to avoid having to tie GPIO9 and GPIO3
   together offboard the EVB-2 for wheel encoder input.  We share the QDEC and
   TC input on the same line for angle and velocity measurement.
 + Consider adding a TC input to each of the QDEC channel A lines so all wheel
   encoder inputs support velocity measurement.
 + Add second CAN transceiver from EVB E70 to H2 and remove CAN jumper.  We can
-  share H2 with uINS and EVB-E70.  Connect transceivers disable line to jumper
+  share H2 with uINS and EVB-E70.  Connect the transceiver's disable line to jumper
   or EVB disable line.
 + Enlarge fiducials from 0.76mm to 1.0mm on both sides.
 
 ________________________________________________________________________________
 
 Changes for r2.1.0
-+ Dual purpose reset line to reset uINS and MCU using an RC filters.  One resets
++ Dual purpose reset line to reset uINS and MCU using RC filters.  One resets
   quickly and the other follows after a delay.
 + Consider loading ICE debugger header for SAME70 MCU by default to support
   developers.
@@ -44,8 +44,8 @@ Changes for r2.1.0
   causing voltage to appear on FET switches and partially enable.
 + Add EVB version number to PCB
 + Consider switching battery to Seiko MS621T for -40 to 85 C temp range.
-X Consider Seiko SC-20S for 32.768 KHz crystal. Is it better?
-+ Add jumper selection of CAN tranceiver to uINS and EVB processor for CAN
+X Consider Seiko SC-20S for 32.768 kHz crystal. Is it better?
++ Add jumper selection of CAN transceiver to uINS and EVB processor for CAN
   support.
 + Consider exposing SAME70 chip erase (PB12) to SMT resistor pads to 3.3V.
 + Fix reversed uINS CAN Rx and Tx lines.  (Double check this).
@@ -69,14 +69,14 @@ X Consider adding a battery management IC.
 X Consider removing second micro USB connector and use a USB switch instead. We
   could use Microchip USB2422 or similar. Extra space freed up can be used for
   battery circuitry.
-+ Jumper to G1_SDA and G2_SCL to CAN transciever to support future generation
++ Jumper to G1_SDA and G2_SCL to CAN transceiver to support future generation
   of uINS which will have new processor with CAN stack. 
 + Consider consolidating the power input FET arrays
 + Move INS reset from common reset to MCU pin.
 + Move voltage sensing circuit to analog capable pin of MCU instead of on INS.
 + Connect QDEC2 and QDEC4 lines to H8 so we can support 3 quadrature encoders.
 x Add pull-up or pull-down resistors on serial Rx lines (or enable SAME70) for
-  TTL serial.  (Not necessary. Both SAME70 and SP330 already includes these.)
+  TTL serial.  (Not necessary. Both SAME70 and SP330 already include these.)
 + Move to 0.0033uF caps on SS/TR lines on voltage regulators to bring rise time
   into spec.
 
@@ -91,7 +91,7 @@ Changes for r2.0
 + SPI config enable pin on uINS should be controlled by MCU.
 + Consider adding dual LEDs for communications status for XBee and WINC.
 + Consider adding MOSFETs instead of two diodes to prioritize the USB power
-  source to elimiate forward voltage drop and power loss.
+  source to eliminate forward voltage drop and power loss.
 + Ensure MCU USB OTG ID detect is connected.
 + Consider making buttons vertical.
 + LED: uINS com, XBee, Wifi, Log/status (tri color).
@@ -99,7 +99,7 @@ X Add blue color line to communications LEDs IF there is room.
 + Move LED traces to closest PADs for easier routing.  Keep status/log on PWM.
 + Add series termination resistors inline with serial lines between Xbee and
   MCU.
-X Do Xbee Tx/Rx pins go into tristate when powered down.  If not, we need a switch for
+X Do Xbee Tx/Rx pins go into tristate when powered down?  If not, we need a switch for
   radio data lines to connector.
 X Do we need the RTS and CTS pins on the external radio header? If so, consider
   moving back to XBee serial. (We don't)
@@ -129,7 +129,7 @@ X Consider connecting USB ID pin to uINS through jumper.
 + Check ATSAME70 part number
 + Push button on strobe pin? (control via software)
 + Add ground fence and reinforce connector GND planes
-+ Cutback copper pour around GPS and 900MHz RF connectors.
++ Cut back copper pour around GPS and 900MHz RF connectors.
 + Larry thinks non-threaded standoffs would be more versatile.
 + Removed copper below ATWINC BLE WiFi device so we have the option to use the
   integrated antenna module.
@@ -140,7 +140,7 @@ ________________________________________________________________________________
 
 Changes for r1.4
 X Headers for both serial ports (alternate LoRa radio and when USB is not
-  connected.
+  connected).
 X Power header/connector if USB is not used.
 X Add SD card.
 x Add SAMA5D27_SOM1 as embedded computer.
@@ -191,7 +191,7 @@ X Consider integrating power header pins into comm header
 + Removed uINS solder paste.
 + Consider moving Xbee radio Tx/Rx LEDs from FTDI to Tx/Rx lines using FETs.
 x Consider adding another USB switch to switch INS between slave USB on hub
-  and master on USB host post
+  and master on USB host port
 x Consider adding third FTDI chip to connect uINS to USB hub in case USB driver
   falls through.
 + Decide to use 5mm or 6mm standoffs for compute module. (We chose 5mm).
@@ -205,18 +205,18 @@ x Consider adding third FTDI chip to connect uINS to USB hub in case USB driver
 x Can we add Pi PWM to header to drive servo motors?  Would be nice to have 4
   PWM.  Maybe we can double up I/O to get this.
 + Method to disable Xbee radio? SMD power jumper?
-+ Add dedicated oscilator so we don't have to do anything special on the PI.
++ Add dedicated oscillator so we don't have to do anything special on the PI.
   Consider using SiTime# SIT1533AI-H4-DCC-32.768E ($1, 2x1.2mm).
   Added a different part from the WiFi shield
 + Ensure that the USB interface to the uINS still works even if Pi power supply
   is not present.  (i.e. if H1 is not connected, the uINS and USB interface
   should still work).  Supply 3.3V (INS.3V3) to FTDI devices as long as it
-  doesn't effect performance.
-+ Fix H2 pin order - try to arrage so we get GPIO numbering in order.
+  doesn't affect performance.
++ Fix H2 pin order - try to arrange so we get GPIO numbering in order.
 x Reconsider need for XBee full handshake UART, add jumper to INS GPIO for DTR
   so it can program
 + Switching USB ESD protection to TI# TPD2EUSB30DRTR.
-+ Reinforce SMD headers with copper pour to prefent them from tearing off.
++ Reinforce SMD headers with copper pour to prevent them from tearing off.
 X Change XBee power switch to MCU control?
 + Check JTAG pinouts
 

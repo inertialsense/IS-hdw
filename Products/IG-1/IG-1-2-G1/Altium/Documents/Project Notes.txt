@@ -12,7 +12,7 @@ x Consider adding Tag-Connect SWD interface.
 + Add diode from 3.3V to VBAT to supply VBAT when powered (if USB is used or
   VBAT is not supplied).
 + Add 1-2uF cap to VBAT to suppress transients when main power is cut.
-+ Add pull-up resistor on GPS reset line so that GPS will be disabled won't
++ Add pull-up resistor on GPS reset line so that GPS will be disabled and won't
   interfere with bootloader update.  Alternatively, the IMX could assert the
   GPS reset during bootloader update.
 + Expose the ZED-F9P second serial port on IG-1 unused pads.

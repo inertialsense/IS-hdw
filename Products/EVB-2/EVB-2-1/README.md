@@ -8,17 +8,17 @@ The EVB-2 PCB assembly design files are provided in Altium Designer format.
 
 ## Features
 
-- 915MHz Xbee radio for RTK (real-time-kinematics)
-- Wi-Fi and Bluetooth Low energy (BLE) for remote data viewing and logging operation
-- Onboard logging to micro SD card.
+- 915 MHz XBee radio for RTK (real-time kinematic)
+- Wi-Fi and Bluetooth Low Energy (BLE) for remote data viewing and logging operation
+- Onboard logging to micro SD card
 - Companion Microchip SAME70 processor that serves as a communication bridge between the µINS, µAHRS, or µIMU and all other interfaces.
 
-- **Tactical Grade IMU (w/ IMU-5)**
+- **Tactical Grade IMU (w/ IMX-5)**
   - **Gyro: 1.5 °/hr Bias Instability, 0.16 °/√hr ARW**
   - **Accel: 19 μg Bias Instability, 0.02 m/s/√hr VRW**
 
-- **High Accuracy INS (w/ IMU-5):  0.03° Roll/Pitch, 0.1° Dynamic Heading**
-- Up to 1KHz IMU and INS Output Data Rate
+- **High Accuracy INS (w/ IMX-5):  0.03° Roll/Pitch, 0.1° Dynamic Heading**
+- Up to 1 kHz IMU and INS Output Data Rate
 - Dual onboard GNSS receivers
 - Dual SMA antenna ports for GPS compassing
 - Size:  70.5 x 45.0 x 12.6 mm
@@ -34,7 +34,7 @@ The EVB-2 PCB assembly design files are provided in Altium Designer format.
 - Automotive Navigation
 - Stabilized Platforms
 - Antenna and Camera Pointing
-- First Responder and Trackers
+- First Responders and Trackers
 - Health, Fitness, and Sport Monitors
 - Robotics and Ground Vehicles
 - Maritime
@@ -45,7 +45,7 @@ The EVB-2 PCB assembly design files are provided in Altium Designer format.
 
 <img src="https://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo.svg" width="100" align="right" />
 
-Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included *LICENSE* file for details.
+Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included [LICENSE](LICENSE) file for details.
 
 ------
 
@@ -53,10 +53,10 @@ Use these Hardware Design files as you wish.  Inertial Sense is not liable for a
 
 ### r2.1.2
 
-+ Move TIOA1 (TC input) pin from GPIO1 to GPIO9 for measuring encoder velocity on to GPIO9 (multi-tie).  We would not like to have to tie GPIO9 and GPIO3 together offboard the EVB-2 for wheel encoder input.  We share the QDEC and TC input on the same line for angle and velocity measurement.
++ Move TIOA1 (TC input) pin from GPIO1 to GPIO9 for measuring encoder velocity on to GPIO9 (multi-tie).  We would like to avoid having to tie GPIO9 and GPIO3 together offboard the EVB-2 for wheel encoder input.  We share the QDEC and TC input on the same line for angle and velocity measurement.
 
 + Consider adding a TC input to each of the QDEC channel A lines so all wheel encoder inputs support velocity measurement.
-+ Add second CAN transceiver from EVB E70 to H2 and remove CAN jumper.  We can share H2 with IMX and EVB-E70.  Connect transceivers disable line to jumper or EVB disable line.
++ Add second CAN transceiver from EVB E70 to H2 and remove CAN jumper.  We can share H2 with IMX and EVB-E70.  Connect the transceiver's disable line to jumper or EVB disable line.
 + Enlarge fiducials from 0.76mm to 1.0mm on both sides.
 + Fix the I2C line (SDA, SCL) reversal on EVB-2 SAME70.
 
@@ -64,7 +64,7 @@ ________________________________________________________________________________
 
 ### r2.1.0
 
-+ Dual purpose reset line to reset IMX and MCU using an RC filters.  One resets
++ Dual purpose reset line to reset IMX and MCU using RC filters.  One resets
   quickly and the other follows after a delay.
 + Consider loading ICE debugger header for SAME70 MCU by default to support
   developers.

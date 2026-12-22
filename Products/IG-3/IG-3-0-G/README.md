@@ -39,7 +39,7 @@ The Inertial Sense IG-3.0 module combines the IMX-6 and GPX-1 dual multi-band GN
 
 <img src="https://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo.svg" width="100" align="right" />
 
-Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included *LICENSE* file for details.
+Use these Hardware Design files as you wish.  Inertial Sense is not liable for any claim, damages, or other liability resulting from their use.  See the included [LICENSE](../../../LICENSE) file for details.
 
 ------
 
